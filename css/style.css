@@ -1,0 +1,14 @@
+body {
+  background: #f8f9fa;
+}
+
+.card {
+  border: none;
+}
+
+.btn-primary {
+  background: #007bff;
+  border: none;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
